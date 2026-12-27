@@ -298,7 +298,7 @@ def add_standard_navbar_items():
 		{
 			"item_label": "Soporte Grintsys",
 			"item_type": "Route",
-			"route": "https://grintsys.freshdesk.com/support/home",
+			"route": "https://leaf.grintsys.com/soporte",
 			"is_standard": 1,
 		},
 	]
